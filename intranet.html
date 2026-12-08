@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intranet | IEP Isaac Newton School</title>
+  <meta name="description" content="Intranet escolar del Colegio Isaac Newton: calificaciones, asistencia, pagos, comunicados y horario para familias, estudiantes y docentes.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#132b47">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="IEP Isaac Newton School">
+  <meta property="og:title" content="Intranet | IEP Isaac Newton School">
+  <meta property="og:description" content="Intranet escolar del Colegio Isaac Newton: calificaciones, asistencia, pagos, comunicados y horario para familias, estudiantes y docentes.">
+  <link rel="icon" type="image/png" href="images/escudo-colegio.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="intranet.css">
+  <link rel="stylesheet" href="contacto.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="intranet-page">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en todas las páginas) ============ -->
+  <header class="hd">
+    <div class="hd__in">
+      <a href="index.html" class="hd-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+        <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+        <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+      </a>
+      <button class="hd-burger" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="hd-nav" aria-label="Navegación principal">
+        <a href="index.html#inicio">Inicio</a>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-nosotros">Nosotros <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-nosotros">
+            <a href="index.html#nosotros"><span aria-hidden="true">🏫</span>Quiénes somos</a>
+            <a href="index.html#vida-escolar"><span aria-hidden="true">📸</span>Vida escolar</a>
+          </div>
+        </div>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-niveles">Niveles <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-niveles">
+            <a href="inicial.html"><span aria-hidden="true">🧸</span>Inicial</a>
+            <a href="primaria.html"><span aria-hidden="true">📚</span>Primaria</a>
+            <a href="secundaria.html"><span aria-hidden="true">🎓</span>Secundaria</a>
+          </div>
+        </div>
+        <a href="index.html#deportes">Deportes</a>
+        <a href="index.html#matriculas">Admisión 2027</a>
+        <a href="#contacto">Contacto</a>
+        <a href="intranet.html" class="hd-btn hd-btn--blue" aria-current="page">Intranet</a>
+        <a href="matricula.html" class="hd-btn hd-btn--gold">Matrícula</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="ix-page">
+    <!-- ============ ACCESO ============ -->
+    <section class="ix-login" id="loginView" aria-labelledby="loginTitle">
+      <div class="wrap ix-login-grid">
+        <div class="ix-login-brand">
+          <span class="eyebrow eyebrow--light">Intranet escolar</span>
+          <h2>Tu colegio, <em>siempre cerca.</em></h2>
+          <p>Un espacio privado para familias, estudiantes y docentes de Isaac Newton School.</p>
+          <ul class="ix-login-features">
+            <li><span aria-hidden="true">📊</span><div><strong>Calificaciones y asistencia</strong><small>Consulta el avance académico del estudiante.</small></div></li>
+            <li><span aria-hidden="true">💳</span><div><strong>Pagos y pensiones</strong><small>Revisa el estado de cuenta y los próximos vencimientos.</small></div></li>
+            <li><span aria-hidden="true">📣</span><div><strong>Comunicados oficiales</strong><small>Mantente al día con las novedades del colegio.</small></div></li>
+          </ul>
+        </div>
+
+        <div class="ix-login-card">
+          <span class="ix-kicker">Acceso privado</span>
+          <h1 id="loginTitle">Iniciar sesión</h1>
+          <p>Ingresa con la cuenta que el colegio te entregó.</p>
+
+          <form id="loginForm" class="ix-form" novalidate>
+            <div class="ix-field">
+              <label for="perfil">Perfil</label>
+              <select id="perfil" name="perfil">
+                <option value="apoderado">Apoderado / familia</option>
+                <option value="estudiante">Estudiante</option>
+                <option value="docente">Docente</option>
+              </select>
+            </div>
+            <div class="ix-field">
+              <label for="usuario">Correo institucional</label>
+              <input id="usuario" name="usuario" type="email" autocomplete="username" placeholder="familia@isaacnewton.edu.pe" aria-describedby="error-usuario" spellcheck="false">
+              <small class="ix-field__error" id="error-usuario" aria-live="polite"></small>
+            </div>
+            <div class="ix-field">
+              <label for="clave">Contraseña</label>
+              <div class="ix-password">
+                <input id="clave" name="clave" type="password" autocomplete="current-password" placeholder="Tu contraseña" aria-describedby="error-clave">
+                <button type="button" id="togglePassword" aria-pressed="false">Mostrar</button>
+              </div>
+              <small class="ix-field__error" id="error-clave" aria-live="polite"></small>
+            </div>
+            <p id="loginError" class="ix-form__error" role="alert"></p>
+            <button class="btn btn--dark ix-submit" type="submit">Ingresar a la intranet <span aria-hidden="true">→</span></button>
+            <button class="btn btn--line ix-submit" type="button" id="demoLogin">Entrar con la cuenta demo</button>
+          </form>
+
+          <div class="ix-demo-box">
+            <strong>Cuenta de demostración</strong>
+            <div><code>familia@isaacnewton.edu.pe</code><code>newton2027</code></div>
+            <small>Este prototipo no contiene información real ni permite cambios oficiales.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PANEL ============ -->
+    <section class="ix-app" id="intranetApp" hidden aria-label="Panel de la intranet">
+      <aside class="ix-sidebar" id="intranetSidebar" aria-label="Módulos de la intranet">
+        <div class="ix-sidebar__head">
+          <span class="ix-sidebar__brand"><span class="ix-sidebar__mark" aria-hidden="true">IN</span><span><strong>ISAAC NEWTON</strong><small>INTRANET</small></span></span>
+          <button class="ix-sidebar__close" id="sidebarClose" type="button" aria-label="Cerrar módulos">×</button>
+        </div>
+
+        <div class="ix-profile">
+          <span class="ix-avatar ix-avatar--lg" id="profileAvatar" aria-hidden="true">LS</span>
+          <strong id="profileName">Lucía Salazar</strong>
+          <small id="profileRole">Apoderada · 5.º A</small>
+          <span class="ix-profile__code">Código 2026-0148</span>
+        </div>
+
+        <nav class="ix-menu" aria-label="Módulos">
+          <button type="button" class="is-active" data-panel="resumen" aria-current="page"><span aria-hidden="true">🏠</span>Resumen</button>
+          <button type="button" data-panel="calificaciones"><span aria-hidden="true">📊</span>Calificaciones</button>
+          <button type="button" data-panel="asistencia"><span aria-hidden="true">✅</span>Asistencia</button>
+          <button type="button" data-panel="pagos"><span aria-hidden="true">💳</span>Pagos</button>
+          <button type="button" data-panel="comunicados"><span aria-hidden="true">📣</span>Comunicados <span class="ix-menu__badge" id="unreadBadge"><span class="sr-only">sin leer: </span>3</span></button>
+          <button type="button" data-panel="horario"><span aria-hidden="true">🗓️</span>Horario</button>
+        </nav>
+
+        <div class="ix-sidebar__foot">
+          <a href="index.html">← Volver al sitio</a>
+          <button type="button" id="logoutBtnSide">Cerrar sesión</button>
+        </div>
+      </aside>
+      <div class="ix-sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+      <div class="ix-main">
+        <header class="ix-topbar">
+          <div class="ix-topbar__left">
+            <button class="ix-menu-btn" id="intranetMenuBtn" type="button" aria-expanded="false" aria-controls="intranetSidebar"><span aria-hidden="true">☰</span> Módulos</button>
+            <div>
+              <span class="ix-topbar__kicker" id="panelKicker">Año escolar 2026</span>
+              <h1 id="panelTitle" tabindex="-1">Mi panel</h1>
+            </div>
+          </div>
+          <div class="ix-topbar__right">
+            <span class="ix-date" id="todayLabel">—</span>
+            <div class="ix-user-chip">
+              <span class="ix-avatar" id="topAvatar" aria-hidden="true">LS</span>
+              <div><strong id="topName">Lucía Salazar</strong><small id="topRole">Apoderada · 5.º A</small></div>
+            </div>
+            <button class="ix-logout" type="button" id="logoutBtn">Salir</button>
+          </div>
+        </header>
+
+        <!-- RESUMEN -->
+        <section class="ix-panel" id="panel-resumen" data-title="Mi panel" data-kicker="Año escolar 2026" aria-labelledby="panelTitle">
+          <div class="ix-welcome">
+            <div>
+              <span class="ix-kicker">Bienvenida</span>
+              <h2>Hola, <span id="welcomeName">Lucía</span>. <em>Todo en orden.</em></h2>
+              <p id="welcomeText">Este es el resumen de <strong>Mateo Rivas Salazar</strong>, 5.º grado · Sección A.</p>
+            </div>
+            <button class="ix-inline-link" type="button" data-goto-panel="calificaciones">Ver calificaciones →</button>
+          </div>
+
+          <div class="ix-stat-grid">
+            <article class="ix-stat"><span class="ix-stat__label">Promedio general</span><strong>17.6</strong><small class="ix-trend">▲ 0.4 vs. II bimestre</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Asistencia</span><strong>95%</strong><small>19 de 20 días en noviembre</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Pensiones</span><strong class="ix-ok">Al día</strong><small>Próximo vencimiento: 05 dic</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Comunicados</span><strong id="statUnread">3</strong><small>sin leer</small></article>
+          </div>
+
+          <div class="ix-two-col">
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Próximas actividades</h2><span class="ix-badge">Agenda</span></div>
+              <ul class="ix-timeline">
+                <li><span class="ix-date-pill">04<br>DIC</span><div><strong>Feria de ciencias de 5.º grado</strong><small>Patio central · 9:00 a. m.</small></div></li>
+                <li><span class="ix-date-pill">05<br>DIC</span><div><strong>Vencimiento de la pensión de diciembre</strong><small>Pago por los canales autorizados.</small></div></li>
+                <li><span class="ix-date-pill">12<br>DIC</span><div><strong>Festival de deportes 2026</strong><small>Estadio municipal · 8:30 a. m.</small></div></li>
+                <li><span class="ix-date-pill">18<br>DIC</span><div><strong>Clausura y entrega de libretas</strong><small>Patio central · 4:00 p. m.</small></div></li>
+              </ul>
+            </article>
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Últimos comunicados</h2><button class="ix-text-link" type="button" data-goto-panel="comunicados">Ver todos →</button></div>
+              <ul class="ix-news-mini" id="newsMini">
+                <li data-ref="0"><span class="ix-dot" aria-hidden="true"></span><div><strong>Festival de deportes 2026</strong><small>24 nov 2026 · <span class="ix-state">Sin leer</span></small></div></li>
+                <li data-ref="1"><span class="ix-dot" aria-hidden="true"></span><div><strong>Clausura del año escolar</strong><small>20 nov 2026 · <span class="ix-state">Sin leer</span></small></div></li>
+                <li data-ref="2"><span class="ix-dot" aria-hidden="true"></span><div><strong>Simulacro Nacional Escolar</strong><small>18 nov 2026 · <span class="ix-state">Sin leer</span></small></div></li>
+                <li data-ref="3"><span class="ix-dot is-read" aria-hidden="true"></span><div><strong>Reunión de padres de familia</strong><small>07 nov 2026 · <span class="ix-state">Leído</span></small></div></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="ix-two-col">
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Rendimiento reciente</h2><span class="ix-badge">III bimestre</span></div>
+              <div class="ix-table-wrap" tabindex="0" aria-label="Tabla de rendimiento reciente">
+                <table class="ix-table">
+                  <thead><tr><th scope="col">Curso</th><th scope="col">Evaluación</th><th scope="col">Nota</th></tr></thead>
+                  <tbody>
+                    <tr><td>Matemática</td><td>Práctica calificada</td><td><span class="ix-grade ix-grade--high">18</span></td></tr>
+                    <tr><td>Comunicación</td><td>Comprensión lectora</td><td><span class="ix-grade ix-grade--high">17</span></td></tr>
+                    <tr><td>Ciencia y Tecnología</td><td>Proyecto de aula</td><td><span class="ix-grade ix-grade--high">18</span></td></tr>
+                    <tr><td>Inglés</td><td>Oral presentation</td><td><span class="ix-grade">16</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Asistencia del mes</h2><span class="ix-badge">Noviembre</span></div>
+              <div class="ix-bars">
+                <div class="ix-bar-row"><span>2–6 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+                <div class="ix-bar-row"><span>9–13 nov</span><div class="ix-bar" role="img" aria-label="80 %"><i style="width:80%"></i></div><b>80%</b></div>
+                <div class="ix-bar-row"><span>16–20 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+                <div class="ix-bar-row"><span>23–27 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+              </div>
+              <p class="ix-note">1 falta justificada (13 nov) · 0 tardanzas.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- CALIFICACIONES -->
+        <section class="ix-panel" id="panel-calificaciones" data-title="Calificaciones" data-kicker="Registro académico · III bimestre" aria-labelledby="panelTitle" hidden>
+          <div class="ix-panel-head">
+            <p>Escala vigesimal (0–20). Notas de demostración del III bimestre.</p>
+            <span class="ix-badge">Actualizado: 30 oct 2026</span>
+          </div>
+          <div class="ix-stat-grid ix-stat-grid--3">
+            <article class="ix-stat"><span class="ix-stat__label">Promedio general</span><strong>17.6</strong><small class="ix-trend">▲ 0.4 vs. II bimestre</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Cursos aprobados</span><strong>7 / 7</strong><small>Sin observaciones</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Mejor curso</span><strong>18.4</strong><small>Matemática</small></article>
+          </div>
+          <article class="ix-card">
+            <div class="ix-card__head"><h2>Detalle por curso</h2><span class="ix-badge">5.º grado A</span></div>
+            <div class="ix-table-wrap" tabindex="0" aria-label="Tabla de calificaciones por curso">
+              <table class="ix-table">
+                <thead><tr><th scope="col">Curso</th><th scope="col">Docente</th><th scope="col">Promedio</th><th scope="col">Tendencia</th><th scope="col">Observación</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Matemática</strong></td><td>R. Campos</td><td><span class="ix-grade ix-grade--high">18.4</span></td><td class="ix-trend">▲ 0.6</td><td>Muy buen desempeño</td></tr>
+                  <tr><td><strong>Comunicación</strong></td><td>M. Torres</td><td><span class="ix-grade ix-grade--high">17.8</span></td><td class="ix-trend">▲ 0.3</td><td>Mejoró en expresión oral</td></tr>
+                  <tr><td><strong>Ciencia y Tecnología</strong></td><td>A. Paredes</td><td><span class="ix-grade ix-grade--high">17.5</span></td><td class="ix-trend">▲ 0.2</td><td>Participación destacada</td></tr>
+                  <tr><td><strong>Inglés</strong></td><td>J. Miller</td><td><span class="ix-grade">16.9</span></td><td class="ix-trend">▲ 0.4</td><td>Buen avance oral</td></tr>
+                  <tr><td><strong>Personal Social</strong></td><td>L. Vega</td><td><span class="ix-grade">17.2</span></td><td>—</td><td>Sin observaciones</td></tr>
+                  <tr><td><strong>Arte y Cultura</strong></td><td>S. Ruiz</td><td><span class="ix-grade ix-grade--high">18.0</span></td><td class="ix-trend">▲ 0.2</td><td>Creatividad destacada</td></tr>
+                  <tr><td><strong>Educación Física</strong></td><td>D. Flores</td><td><span class="ix-grade">17.4</span></td><td>—</td><td>Participación constante</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="ix-note">Las calificaciones finales del año se confirman en la libreta oficial entregada por el colegio.</p>
+          </article>
+        </section>
+
+        <!-- ASISTENCIA -->
+        <section class="ix-panel" id="panel-asistencia" data-title="Asistencia" data-kicker="Control de asistencia · Noviembre" aria-labelledby="panelTitle" hidden>
+          <div class="ix-panel-head">
+            <p>Registro de demostración del mes de noviembre (20 días de clase).</p>
+            <span class="ix-badge">5.º grado A</span>
+          </div>
+          <div class="ix-stat-grid">
+            <article class="ix-stat"><span class="ix-stat__label">Asistencia</span><strong>95%</strong><small>19 de 20 días</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Puntualidad</span><strong>100%</strong><small>Sin tardanzas</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Faltas</span><strong>1</strong><small>Justificada</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Tardanzas</span><strong>0</strong><small>En noviembre</small></article>
+          </div>
+          <div class="ix-two-col">
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Asistencia por semana</h2><span class="ix-badge">Noviembre</span></div>
+              <div class="ix-bars">
+                <div class="ix-bar-row"><span>2–6 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+                <div class="ix-bar-row"><span>9–13 nov</span><div class="ix-bar" role="img" aria-label="80 %"><i style="width:80%"></i></div><b>80%</b></div>
+                <div class="ix-bar-row"><span>16–20 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+                <div class="ix-bar-row"><span>23–27 nov</span><div class="ix-bar" role="img" aria-label="100 %"><i style="width:100%"></i></div><b>100%</b></div>
+              </div>
+            </article>
+            <article class="ix-card">
+              <div class="ix-card__head"><h2>Últimos registros</h2></div>
+              <div class="ix-table-wrap" tabindex="0" aria-label="Tabla de últimos registros de asistencia">
+                <table class="ix-table ix-table--compact">
+                  <thead><tr><th scope="col">Fecha</th><th scope="col">Estado</th><th scope="col">Observación</th></tr></thead>
+                  <tbody>
+                    <tr><td>Vie 27 nov</td><td><span class="ix-status ix-status--ok">Presente</span></td><td>Ingreso 7:41 a. m.</td></tr>
+                    <tr><td>Jue 26 nov</td><td><span class="ix-status ix-status--ok">Presente</span></td><td>Ingreso 7:38 a. m.</td></tr>
+                    <tr><td>Mié 25 nov</td><td><span class="ix-status ix-status--ok">Presente</span></td><td>Ingreso 7:42 a. m.</td></tr>
+                    <tr><td>Mar 24 nov</td><td><span class="ix-status ix-status--ok">Presente</span></td><td>Ingreso 7:45 a. m.</td></tr>
+                    <tr><td>Vie 13 nov</td><td><span class="ix-status ix-status--pending">Justificada</span></td><td>Cita médica</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- PAGOS -->
+        <section class="ix-panel" id="panel-pagos" data-title="Pagos y pensiones" data-kicker="Estado de cuenta · 2026" aria-labelledby="panelTitle" hidden>
+          <div class="ix-panel-head">
+            <p>Resumen demostrativo. Los importes oficiales se confirman en tesorería.</p>
+            <span class="ix-status ix-status--ok">Cuenta al día</span>
+          </div>
+          <div class="ix-stat-grid ix-stat-grid--3">
+            <article class="ix-stat"><span class="ix-stat__label">Estado actual</span><strong class="ix-ok">Al día</strong><small>Sin deuda vencida</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Próximo vencimiento</span><strong>05 dic</strong><small>Pensión de diciembre · S/ 620.00</small></article>
+            <article class="ix-stat"><span class="ix-stat__label">Pagado en 2026</span><strong>S/ 6,060</strong><small>Matrícula + 9 pensiones</small></article>
+          </div>
+          <article class="ix-card">
+            <div class="ix-card__head"><h2>Movimientos del año</h2><span class="ix-badge">Año escolar 2026</span></div>
+            <div class="ix-table-wrap" tabindex="0" aria-label="Tabla de movimientos del año">
+              <table class="ix-table">
+                <thead><tr><th scope="col">Concepto</th><th scope="col">Periodo</th><th scope="col">Monto</th><th scope="col">Estado</th><th scope="col">Vencimiento</th><th scope="col"><span class="sr-only">Acciones</span></th></tr></thead>
+                <tbody id="paymentsBody"></tbody>
+              </table>
+            </div>
+            <p class="ix-note">Los pagos se realizan por los canales autorizados por el colegio. Este prototipo no procesa pagos reales.</p>
+          </article>
+        </section>
+
+        <!-- COMUNICADOS -->
+        <section class="ix-panel" id="panel-comunicados" data-title="Comunicados" data-kicker="Mensajes del colegio" aria-labelledby="panelTitle" hidden>
+          <div class="ix-panel-head">
+            <p>Tienes <strong id="unreadCount">3</strong> comunicados sin leer.</p>
+            <button class="ix-action" type="button" id="markAllRead">Marcar todos como leídos</button>
+          </div>
+          <div class="ix-announcements" id="announcementList">
+            <article class="ix-announcement is-unread" data-announcement>
+              <button class="ix-announcement__head" type="button" aria-expanded="false">
+                <span class="ix-announcement__dot" aria-hidden="true"></span>
+                <span class="ix-announcement__main">
+                  <span class="ix-announcement__meta">DEPORTES · 24 NOV 2026</span>
+                  <strong>Festival de deportes 2026</strong>
+                  <small>Inscripciones abiertas para las disciplinas del festival anual.</small>
+                </span>
+                <span class="ix-announcement__toggle" aria-hidden="true">+</span>
+              </button>
+              <div class="ix-announcement__body" hidden>
+                <p>El festival se realizará el sábado 12 de diciembre en el estadio municipal. Las familias pueden acompañar a los estudiantes desde las 8:30 a. m. La indumentaria será entregada por el colegio.</p>
+              </div>
+            </article>
+            <article class="ix-announcement is-unread" data-announcement>
+              <button class="ix-announcement__head" type="button" aria-expanded="false">
+                <span class="ix-announcement__dot" aria-hidden="true"></span>
+                <span class="ix-announcement__main">
+                  <span class="ix-announcement__meta">ACADÉMICO · 20 NOV 2026</span>
+                  <strong>Clausura del año escolar</strong>
+                  <small>Ceremonia de cierre y entrega de libretas finales.</small>
+                </span>
+                <span class="ix-announcement__toggle" aria-hidden="true">+</span>
+              </button>
+              <div class="ix-announcement__body" hidden>
+                <p>La ceremonia de clausura será el viernes 18 de diciembre a las 4:00 p. m. en el patio central. Ese día se entregarán las libretas finales; se recomienda asistir con el estudiante.</p>
+              </div>
+            </article>
+            <article class="ix-announcement is-unread" data-announcement>
+              <button class="ix-announcement__head" type="button" aria-expanded="false">
+                <span class="ix-announcement__dot" aria-hidden="true"></span>
+                <span class="ix-announcement__main">
+                  <span class="ix-announcement__meta">SEGURIDAD · 18 NOV 2026</span>
+                  <strong>Simulacro Nacional Escolar</strong>
+                  <small>El colegio participará en el simulacro programado por el Ministerio de Educación.</small>
+                </span>
+                <span class="ix-announcement__toggle" aria-hidden="true">+</span>
+              </button>
+              <div class="ix-announcement__body" hidden>
+                <p>El simulacro se realizará el viernes 27 de noviembre a las 10:00 a. m. Los estudiantes deben asistir con el uniforme completo y seguir las indicaciones de sus docentes. No se requiere material adicional.</p>
+              </div>
+            </article>
+            <article class="ix-announcement" data-announcement>
+              <button class="ix-announcement__head" type="button" aria-expanded="false">
+                <span class="ix-announcement__dot" aria-hidden="true"></span>
+                <span class="ix-announcement__main">
+                  <span class="ix-announcement__meta">FAMILIAS · 07 NOV 2026</span>
+                  <strong>Reunión de padres de familia</strong>
+                  <small>Resumen de los acuerdos de la reunión del viernes 6 de noviembre.</small>
+                </span>
+                <span class="ix-announcement__toggle" aria-hidden="true">+</span>
+              </button>
+              <div class="ix-announcement__body" hidden>
+                <p>Gracias a todas las familias por su participación. Los acuerdos principales fueron: reforzar la lectura diaria en casa, revisar la agenda semanal y confirmar la asistencia a las actividades de cierre de año.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- HORARIO -->
+        <section class="ix-panel" id="panel-horario" data-title="Horario" data-kicker="Horario semanal · 5.º A" aria-labelledby="panelTitle" hidden>
+          <div class="ix-panel-head">
+            <p>Turno mañana. Horario demostrativo sujeto a cambios.</p>
+            <span class="ix-badge">Hoy: <span id="todayName">—</span></span>
+          </div>
+          <article class="ix-card">
+            <div class="ix-table-wrap" tabindex="0" aria-label="Horario semanal">
+              <table class="ix-table ix-schedule" id="scheduleTable">
+                <thead><tr><th scope="col">Hora</th><th scope="col">Lunes</th><th scope="col">Martes</th><th scope="col">Miércoles</th><th scope="col">Jueves</th><th scope="col">Viernes</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">7:45 – 8:30</th><td>Tutoría</td><td>Matemática</td><td>Comunicación</td><td>Ciencia y Tecnología</td><td>Inglés</td></tr>
+                  <tr><th scope="row">8:30 – 9:15</th><td>Matemática</td><td>Comunicación</td><td>Matemática</td><td>Personal Social</td><td>Matemática</td></tr>
+                  <tr><th scope="row">9:15 – 10:00</th><td>Comunicación</td><td>Inglés</td><td>Ciencia y Tecnología</td><td>Matemática</td><td>Comunicación</td></tr>
+                  <tr><th scope="row">10:00 – 10:30</th><td colspan="5" class="ix-break">☀️ Recreo</td></tr>
+                  <tr><th scope="row">10:30 – 11:15</th><td>Ciencia y Tecnología</td><td>Personal Social</td><td>Inglés</td><td>Comunicación</td><td>Arte y Cultura</td></tr>
+                  <tr><th scope="row">11:15 – 12:00</th><td>Personal Social</td><td>Ciencia y Tecnología</td><td>Arte y Cultura</td><td>Inglés</td><td>Educación Física</td></tr>
+                  <tr><th scope="row">12:00 – 12:45</th><td>Arte y Cultura</td><td>Educación Física</td><td>Personal Social</td><td>Arte y Cultura</td><td>Tutoría</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="ix-note">El horario puede actualizarse por actividades institucionales. Confirma los cambios en Comunicados.</p>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detalle de pago -->
+  <dialog id="paymentDialog" class="dialog ix-payment-dialog" aria-labelledby="paymentTitle">
+    <div class="dialog__inner">
+      <div class="dialog__head">
+        <span class="ix-kicker">Detalle de pago</span>
+        <button class="dialog__close" type="button" id="closePayment" aria-label="Cerrar detalle de pago">×</button>
+      </div>
+      <h2 id="paymentTitle">Pensión</h2>
+      <dl class="ix-payment-facts">
+        <div><dt>Periodo</dt><dd id="paymentPeriod">—</dd></div>
+        <div><dt>Monto</dt><dd id="paymentAmount">—</dd></div>
+        <div><dt>Estado</dt><dd id="paymentStatus">—</dd></div>
+        <div><dt>Vencimiento</dt><dd id="paymentDue">—</dd></div>
+      </dl>
+      <p class="ix-payment-note">Registro de demostración. No representa un comprobante oficial ni procesa pagos reales.</p>
+    </div>
+  </dialog>
+
+  <div class="ix-toast" id="intranetToast" role="status" aria-live="polite" hidden></div>
+
+  <!-- ============ PIE DE PÁGINA (igual en todas las páginas) ============ -->
+  <footer class="ft" id="contacto">
+    <div class="wrap">
+      <div class="ft__main">
+        <div class="ft__about">
+          <a href="index.html" class="ft-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+            <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+            <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+          </a>
+          <p>Educación integral en Inicial, Primaria y Secundaria: excelencia académica, valores y deporte en Barranca.</p>
+        </div>
+        <nav class="ft__col" aria-label="Explora">
+          <strong>EXPLORA</strong>
+          <a href="index.html#nosotros">Nosotros</a>
+          <a href="index.html#nivel-educativo">Niveles educativos</a>
+          <a href="index.html#deportes">Deportes</a>
+          <a href="index.html#vida-escolar">Vida escolar</a>
+        </nav>
+        <nav class="ft__col" aria-label="Servicios">
+          <strong>SERVICIOS</strong>
+          <a href="matricula.html">Matrículas 2027</a>
+          <a href="matricula.html#pagos">Información de pagos</a>
+          <a href="intranet.html" aria-current="page">Intranet escolar</a>
+        </nav>
+        <div class="ft__col">
+          <strong>CONTACTO</strong>
+          <address>Barranca, Lima · Perú</address>
+          <span>Escríbenos con los botones de la esquina inferior derecha.</span>
+          <a class="ft__social" href="https://www.facebook.com/IsaacNewtonSchool/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2.2C16.7 2.1 15.7 2 14.6 2 12.1 2 10.5 3.5 10.5 6.2V8H8v3.4h2.5V22H14V11.4h2.7L17 8z"/></svg> Facebook oficial <span class="sr-only">(se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+      <div class="ft__bottom">
+        <span>© 2026 IEP Isaac Newton School · Barranca</span>
+        <span>Prototipo académico · No es el sitio web oficial del colegio</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+  <script src="intranet.js" defer></script>
+  <script src="contacto.js" defer></script>
+</body>
+</html>

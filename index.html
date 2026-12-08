@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IEP Isaac Newton School | Barranca · Admisión 2027</title>
+  <meta name="description" content="Colegio Isaac Newton de Barranca: Inicial, Primaria y Secundaria con formación académica, valores y deporte. Admisión 2027 abierta.">
+  <meta name="theme-color" content="#132b47">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="IEP Isaac Newton School">
+  <meta property="og:title" content="IEP Isaac Newton School | Barranca · Admisión 2027">
+  <meta property="og:description" content="Colegio Isaac Newton de Barranca: Inicial, Primaria y Secundaria con formación académica, valores y deporte. Admisión 2027 abierta.">
+  <link rel="icon" type="image/png" href="images/escudo-colegio.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/contacto.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="home-page">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en todas las páginas) ============
+       Módulos: Inicio · Nosotros · Propuesta educativa · Comunidad · Admisión 2027.
+       Cada opción de los submenús es una pestaña (página) propia. -->
+  <header class="hd">
+    <div class="hd__in">
+      <a href="index.html" class="hd-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+        <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+        <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+      </a>
+      <button class="hd-burger" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="hd-nav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-nosotros">Nosotros <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-nosotros">
+            <a href="paginas/nosotros/nosotros.html"><span aria-hidden="true">🏫</span>Quiénes somos</a>
+            <a href="paginas/nosotros/identidad.html"><span aria-hidden="true">🎯</span>Misión, visión y valores</a>
+            <a href="paginas/nosotros/locales.html"><span aria-hidden="true">📍</span>Nuestros locales</a>
+          </div>
+        </div>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-propuesta">Propuesta educativa <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-propuesta">
+            <a href="paginas/propuesta-educativa/propuesta-educativa.html"><span aria-hidden="true">💡</span>Nuestra propuesta</a>
+            <a href="paginas/propuesta-educativa/inicial.html"><span aria-hidden="true">🧸</span>Inicial</a>
+            <a href="paginas/propuesta-educativa/primaria.html"><span aria-hidden="true">📚</span>Primaria</a>
+            <a href="paginas/propuesta-educativa/secundaria.html"><span aria-hidden="true">🎓</span>Secundaria</a>
+          </div>
+        </div>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-comunidad">Comunidad <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-comunidad">
+            <a href="paginas/comunidad/vida-escolar.html"><span aria-hidden="true">📸</span>Vida escolar</a>
+            <a href="paginas/comunidad/deportes.html"><span aria-hidden="true">🏅</span>Deportes</a>
+            <a href="paginas/comunidad/familias.html"><span aria-hidden="true">👨‍👩‍👧</span>Familias</a>
+          </div>
+        </div>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-admision">Admisión 2027 <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-admision">
+            <a href="paginas/admision/matricula.html"><span aria-hidden="true">📝</span>Solicitud de matrícula</a>
+            <a href="paginas/admision/requisitos.html"><span aria-hidden="true">📂</span>Requisitos y cronograma</a>
+            <a href="paginas/admision/pagos.html"><span aria-hidden="true">💳</span>Pensiones y pagos</a>
+            <a href="paginas/admision/preguntas.html"><span aria-hidden="true">❓</span>Preguntas frecuentes</a>
+          </div>
+        </div>
+        <a href="paginas/contacto/contacto.html">Contacto</a>
+        <a href="intranet-app/" class="hd-btn hd-btn--blue">Intranet</a>
+        <a href="paginas/admision/matricula.html" class="hd-btn hd-btn--gold">Matrícula</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PESTAÑA INICIO · responsable: Josué Caleb Yovera ============
+         Inicio es la portada: resume el colegio y lleva a cada pestaña. -->
+
+    <!-- ===== PORTADA ===== -->
+    <section class="bn" id="inicio" aria-labelledby="bn-title">
+      <div class="bn-grid">
+        <div class="bn-text">
+          <p class="bn-kick">¡La espera terminó!</p>
+          <h1 id="bn-title">ADMISIÓN<span class="bn-year"><i aria-hidden="true"></i>2027<i aria-hidden="true"></i></span></h1>
+          <p class="bn-sub">Formación académica y en valores en Inicial, Primaria y Secundaria</p>
+          <p>Mucho más que clases: acompañamos cada etapa escolar en Barranca con metodologías activas, talleres creativos y principios que los guiarán toda la vida.</p>
+          <div class="bn-actions">
+            <a class="btn bn-cta" href="paginas/admision/matricula.html">Postula aquí <span aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="paginas/propuesta-educativa/propuesta-educativa.html">Conoce la propuesta</a>
+          </div>
+        </div>
+        <!-- IMAGEN EDITABLE: reemplaza images/inicio.jpg por la foto principal del colegio -->
+        <figure class="bn-photo">
+          <img src="images/inicio.jpg" alt="Afiche de Admisión 2027: estudiante con uniforme del colegio junto a los niveles Inicial, Primaria y Secundaria" width="800" height="600">
+        </figure>
+      </div>
+      <nav class="bn-levels" aria-label="Accesos rápidos a los niveles">
+        <a href="paginas/propuesta-educativa/inicial.html"><span aria-hidden="true">🧸</span>Inicial</a>
+        <a href="paginas/propuesta-educativa/primaria.html"><span aria-hidden="true">📚</span>Primaria</a>
+        <a href="paginas/propuesta-educativa/secundaria.html"><span aria-hidden="true">🎓</span>Secundaria</a>
+      </nav>
+    </section>
+
+    <!-- ===== EXPLORA EL COLEGIO: ACCESO A CADA PESTAÑA ===== -->
+    <section class="sec in-explore" id="explora" aria-labelledby="explora-title">
+      <div class="wrap">
+        <div class="heading reveal">
+          <span class="eyebrow">Explora el colegio</span>
+          <h2 id="explora-title">Todo lo que necesitas saber, <em>en un clic</em></h2>
+          <p>Cada módulo tiene sus propias pestañas. Elige por dónde empezar.</p>
+        </div>
+        <div class="in-tabs">
+          <article class="in-tab reveal" style="--tono:var(--blue)">
+            <figure><img src="images/estudiantes.jpg" alt="" width="800" height="533" loading="lazy"></figure>
+            <div class="in-tab__txt"><span class="in-tab__no">01 · 3 pestañas</span><h3><a href="paginas/nosotros/nosotros.html">Nosotros</a></h3><p>Quiénes somos, nuestra identidad y dónde encontrarnos.</p>
+              <ul class="in-tab__subs" aria-label="Pestañas de Nosotros"><li><a href="paginas/nosotros/nosotros.html"><span aria-hidden="true">🏫</span>Quiénes somos</a></li><li><a href="paginas/nosotros/identidad.html"><span aria-hidden="true">🎯</span>Misión, visión y valores</a></li><li><a href="paginas/nosotros/locales.html"><span aria-hidden="true">📍</span>Nuestros locales</a></li></ul>
+            </div>
+          </article>
+          <article class="in-tab reveal" style="--tono:var(--primaria)">
+            <figure><img src="images/nivel-2.jpg" alt="" width="800" height="533" loading="lazy"></figure>
+            <div class="in-tab__txt"><span class="in-tab__no">02 · 4 pestañas</span><h3><a href="paginas/propuesta-educativa/propuesta-educativa.html">Propuesta educativa</a></h3><p>Nuestro enfoque y cada nivel educativo, de 3 años a 5.º de secundaria.</p>
+              <ul class="in-tab__subs" aria-label="Pestañas de Propuesta educativa"><li><a href="paginas/propuesta-educativa/propuesta-educativa.html"><span aria-hidden="true">💡</span>Nuestra propuesta</a></li><li><a href="paginas/propuesta-educativa/inicial.html"><span aria-hidden="true">🧸</span>Inicial</a></li><li><a href="paginas/propuesta-educativa/primaria.html"><span aria-hidden="true">📚</span>Primaria</a></li><li><a href="paginas/propuesta-educativa/secundaria.html"><span aria-hidden="true">🎓</span>Secundaria</a></li></ul>
+            </div>
+          </article>
+          <article class="in-tab reveal" style="--tono:var(--green)">
+            <figure><img src="images/voley.jpg" alt="" width="800" height="533" loading="lazy"></figure>
+            <div class="in-tab__txt"><span class="in-tab__no">03 · 3 pestañas</span><h3><a href="paginas/comunidad/vida-escolar.html">Comunidad</a></h3><p>El día a día del colegio, el deporte y la participación de las familias.</p>
+              <ul class="in-tab__subs" aria-label="Pestañas de Comunidad"><li><a href="paginas/comunidad/vida-escolar.html"><span aria-hidden="true">📸</span>Vida escolar</a></li><li><a href="paginas/comunidad/deportes.html"><span aria-hidden="true">🏅</span>Deportes</a></li><li><a href="paginas/comunidad/familias.html"><span aria-hidden="true">👨‍👩‍👧</span>Familias</a></li></ul>
+            </div>
+          </article>
+          <article class="in-tab in-tab--gold reveal" style="--tono:var(--gold-deep)">
+            <figure><img src="images/inicio.jpg" alt="" width="800" height="533" loading="lazy"></figure>
+            <div class="in-tab__txt"><span class="in-tab__no">04 · 4 pestañas</span><h3><a href="paginas/admision/matricula.html">Admisión 2027</a></h3><p>Todo para postular: solicitud, requisitos, pagos y respuestas.</p>
+              <ul class="in-tab__subs" aria-label="Pestañas de Admisión 2027"><li><a href="paginas/admision/matricula.html"><span aria-hidden="true">📝</span>Solicitud de matrícula</a></li><li><a href="paginas/admision/requisitos.html"><span aria-hidden="true">📂</span>Requisitos y cronograma</a></li><li><a href="paginas/admision/pagos.html"><span aria-hidden="true">💳</span>Pensiones y pagos</a></li><li><a href="paginas/admision/preguntas.html"><span aria-hidden="true">❓</span>Preguntas frecuentes</a></li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EN CIFRAS ===== -->
+    <section class="in-stats" aria-label="El colegio en cifras">
+      <div class="wrap">
+        <ul class="in-stats__list">
+          <li class="reveal"><strong>3</strong><span>niveles educativos</span></li>
+          <li class="reveal"><strong>14</strong><span>grados, de 3 años a 5.º de secundaria</span></li>
+          <li class="reveal"><strong>2</strong><span>locales en Barranca</span></li>
+          <li class="reveal"><strong>4</strong><span>disciplinas deportivas</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== NIVELES EDUCATIVOS ===== -->
+    <section class="sec" id="nivel-educativo" aria-labelledby="niveles-title">
+      <div class="wrap">
+        <div class="heading-row reveal">
+          <div class="heading">
+            <span class="eyebrow">Niveles educativos</span>
+            <h2 id="niveles-title">Una formación para <em>cada etapa</em></h2>
+            <p>Elige un nivel para conocerlo.</p>
+          </div>
+          <a class="link-arrow" href="paginas/propuesta-educativa/propuesta-educativa.html#niveles">Comparar niveles <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="grid grid--3">
+          <a class="lcard reveal" href="paginas/propuesta-educativa/inicial.html" style="--nivel:var(--inicial)">
+            <img src="images/nivel-1.jpg" alt="" width="800" height="600" loading="lazy">
+            <span class="lcard__arrow" aria-hidden="true">↗</span>
+            <div class="lcard__txt"><span class="lcard__ages">3 a 5 años</span><h3>Inicial</h3><p>Primeros pasos en el aprendizaje a través del juego y el descubrimiento.</p></div>
+          </a>
+          <a class="lcard reveal" href="paginas/propuesta-educativa/primaria.html" style="--nivel:var(--primaria)">
+            <img src="images/nivel-2.jpg" alt="" width="800" height="600" loading="lazy">
+            <span class="lcard__arrow" aria-hidden="true">↗</span>
+            <div class="lcard__txt"><span class="lcard__ages">1.º a 6.º grado</span><h3>Primaria</h3><p>Aprendizaje activo con inglés constante, matemática sólida y trabajo en equipo.</p></div>
+          </a>
+          <a class="lcard reveal" href="paginas/propuesta-educativa/secundaria.html" style="--nivel:var(--secundaria)">
+            <img src="images/nivel-3.jpg" alt="" width="800" height="600" loading="lazy">
+            <span class="lcard__arrow" aria-hidden="true">↗</span>
+            <div class="lcard__txt"><span class="lcard__ages">1.º a 5.º año</span><h3>Secundaria</h3><p>Preparación académica y orientación vocacional para los retos del futuro.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOVEDADES (las 3 más recientes de Comunidad) ===== -->
+    <section class="sec sec--white" id="novedades" aria-labelledby="novedades-title">
+      <div class="wrap">
+        <div class="heading-row reveal">
+          <div class="heading">
+            <span class="eyebrow">Novedades</span>
+            <h2 id="novedades-title">Lo último en <em>el colegio</em></h2>
+          </div>
+          <a class="link-arrow" href="paginas/comunidad/vida-escolar.html">Ver todos los momentos <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="in-news">
+          <a class="in-news__item in-news__item--big reveal" href="paginas/comunidad/deportes.html">
+            <img src="images/basquet.jpg" alt="Equipo de básquet del colegio con su entrenador" width="800" height="800" loading="lazy">
+            <div><span>Deporte</span><h3>Subcampeones de básquet en los Juegos Escolares 2024</h3></div>
+          </a>
+          <a class="in-news__item reveal" href="paginas/comunidad/vida-escolar.html">
+            <img src="images/estudiantes.jpg" alt="Estudiantes con sus compendios de estudio" width="800" height="533" loading="lazy">
+            <div><span>Académico</span><h3>Entrega de compendios del IV bimestre</h3></div>
+          </a>
+          <a class="in-news__item reveal" href="paginas/comunidad/vida-escolar.html">
+            <img src="images/nivel-1.jpg" alt="Estudiantes en el patio durante el simulacro" width="800" height="533" loading="lazy">
+            <div><span>Convivencia</span><h3>III Simulacro Multipeligro 2026</h3></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ADMISIÓN 2027 ===== -->
+    <section class="sec" id="matriculas" aria-labelledby="matriculas-title">
+      <div class="wrap">
+        <div class="in-adm reveal">
+          <div class="in-adm__copy">
+            <span class="eyebrow">Admisión 2027</span>
+            <h2 id="matriculas-title">Asegura su vacante <em>en 3 pasos</em></h2>
+            <ol class="in-adm__steps">
+              <li><span>1</span>Completa la solicitud en línea</li>
+              <li><span>2</span>Revisa e imprime tu resumen</li>
+              <li><span>3</span>Confirma requisitos con el colegio</li>
+            </ol>
+            <div class="btns">
+              <a class="btn btn--dark" href="paginas/admision/matricula.html#solicitud">Abrir solicitud <span aria-hidden="true">→</span></a>
+              <a class="btn btn--line" href="paginas/admision/requisitos.html">Ver requisitos</a>
+            </div>
+          </div>
+          <div class="in-adm__call">
+            <span>Informes y matrículas</span>
+            <a href="tel:+51950359468">950 359 468</a>
+            <small>Pasaje Primavera 298, Barranca</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTRANET ===== -->
+    <section class="iband" id="intranet" aria-labelledby="intranet-title">
+      <div class="wrap iband__in">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--light">Comunidad Isaac Newton</span>
+          <h2 id="intranet-title">Toda la vida escolar, <em>en un solo lugar.</em></h2>
+          <p>Familias, estudiantes y docentes consultan notas, asistencia, pagos, comunicados y horarios desde la intranet.</p>
+          <ul class="iband__list" aria-label="Módulos de la intranet">
+            <li>Calificaciones</li><li>Asistencia</li><li>Pagos</li><li>Comunicados</li><li>Horario</li>
+          </ul>
+          <a href="intranet-app/" class="btn btn--on-dark">Ingresar a la intranet <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="iband__art reveal" aria-hidden="true">
+          <div class="iwin">
+            <div class="iwin__bar"><i></i><i></i><i></i></div>
+            <div class="iwin__body">
+              <span class="iwin__mark">IN</span>
+              <strong>Hola, Lucía</strong>
+              <small>Mateo · 5.º grado · Sección A</small>
+              <div class="iwin__stats"><span>17.6<small>Promedio</small></span><span>95%<small>Asistencia</small></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA (igual en todas las páginas) ============ -->
+  <footer class="ft" id="contacto">
+    <div class="wrap">
+      <div class="ft__main ft__main--wide">
+        <div class="ft__about">
+          <a href="index.html" class="ft-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+            <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+            <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+          </a>
+          <p>Educación integral en Inicial, Primaria y Secundaria: excelencia académica, valores y deporte en Barranca.</p>
+          <!-- NOTA DEL EQUIPO: datos tomados del afiche de Admisión 2027 (images/inicio.jpg). Confirmar con el colegio. -->
+          <address>Pasaje Primavera 298, Barranca<br>Sede Inicial: Jr. Primavera 390</address>
+          <a class="ft__phone" href="tel:+51950359468">Matrículas: 950 359 468</a>
+          <a class="ft__social" href="https://www.facebook.com/IsaacNewtonSchool/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2.2C16.7 2.1 15.7 2 14.6 2 12.1 2 10.5 3.5 10.5 6.2V8H8v3.4h2.5V22H14V11.4h2.7L17 8z"/></svg> Facebook oficial <span class="sr-only">(se abre en una pestaña nueva)</span></a>
+        </div>
+        <nav class="ft__col" aria-label="Nosotros">
+          <strong>NOSOTROS</strong>
+          <a href="paginas/nosotros/nosotros.html">Quiénes somos</a>
+          <a href="paginas/nosotros/identidad.html">Misión, visión y valores</a>
+          <a href="paginas/nosotros/locales.html">Nuestros locales</a>
+        </nav>
+        <nav class="ft__col" aria-label="Propuesta educativa">
+          <strong>PROPUESTA EDUCATIVA</strong>
+          <a href="paginas/propuesta-educativa/propuesta-educativa.html">Nuestra propuesta</a>
+          <a href="paginas/propuesta-educativa/inicial.html">Inicial</a>
+          <a href="paginas/propuesta-educativa/primaria.html">Primaria</a>
+          <a href="paginas/propuesta-educativa/secundaria.html">Secundaria</a>
+        </nav>
+        <nav class="ft__col" aria-label="Comunidad">
+          <strong>COMUNIDAD</strong>
+          <a href="paginas/comunidad/vida-escolar.html">Vida escolar</a>
+          <a href="paginas/comunidad/deportes.html">Deportes</a>
+          <a href="paginas/comunidad/familias.html">Familias</a>
+        </nav>
+        <nav class="ft__col" aria-label="Admisión 2027">
+          <strong>ADMISIÓN 2027</strong>
+          <a href="paginas/admision/matricula.html">Solicitud de matrícula</a>
+          <a href="paginas/admision/requisitos.html">Requisitos y cronograma</a>
+          <a href="paginas/admision/pagos.html">Pensiones y pagos</a>
+          <a href="paginas/admision/preguntas.html">Preguntas frecuentes</a>
+        </nav>
+      </div>
+      <div class="ft__bottom">
+        <span>© 2026 IEP Isaac Newton School · Barranca · <a href="paginas/contacto/contacto.html">Contacto</a> · <a href="intranet-app/">Intranet escolar</a></span>
+        <span>Prototipo académico · No es el sitio web oficial del colegio</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+/* ============================================================
+   PESTAÑA PROPUESTA EDUCATIVA (propuesta-educativa.html)
+   Prefijo .pe- · usa variables, .pillars y .tabs de styles.css.
+   ============================================================ */
+
+/* Pilares en el color de la pestaña */
+.pe-pillars li:nth-child(1) { --nivel: var(--blue); }
+.pe-pillars li:nth-child(2) { --nivel: var(--gold-deep); }
+.pe-pillars li:nth-child(3) { --nivel: var(--green); }
+.pe-pillars li:nth-child(4) { --nivel: var(--inicial); }
+
+/* Trayectoria: barra de 14 grados */
+.pe-track { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 3fr 6fr 5fr; gap: 14px; }
+.pe-track__lvl { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.pe-track__lvl > a { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; background: #fff; border: 2px solid var(--ink); border-left: 8px solid var(--nivel); border-radius: 18px; color: var(--ink); text-decoration: none; box-shadow: 4px 4px 0 var(--nivel); transition: transform .2s, box-shadow .2s; }
+.pe-track__lvl > a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--nivel); }
+.pe-track__name { font: 800 1.15rem var(--display); }
+.pe-track__range { font-size: .85rem; color: var(--muted); font-weight: 600; }
+.pe-track__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+.pe-track__steps li { display: grid; place-items: center; min-height: 64px; background: var(--nivel); color: #fff; border: 2px solid var(--ink); border-radius: 14px; font: 800 1.05rem var(--display); transition: transform .2s; }
+.pe-track__steps li:first-child { border-radius: 22px 14px 14px 22px; }
+.pe-track__steps li:last-child { border-radius: 14px 22px 22px 14px; }
+.pe-track__lvl:hover .pe-track__steps li { transform: translateY(-4px); }
+.pe-track__lvl:hover .pe-track__steps li:nth-child(even) { transform: translateY(-6px); }
+
+/* Pestañas de niveles */
+.pe-panel { display: grid; grid-template-columns: 1.4fr 1fr; gap: 36px; align-items: start; }
+.pe-panel__ages { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .06em; color: #fff; background: var(--nivel); border: 2px solid var(--ink); border-radius: 999px; padding: 4px 14px; }
+.pe-panel h3 { font: 800 clamp(1.7rem, 3vw, 2.3rem)/1.1 var(--display); color: var(--nivel); margin: 14px 0 10px; }
+.pe-panel__main > p { margin: 0 0 22px; font-size: 1.05rem; color: var(--text); max-width: 36em; }
+.pe-panel h4 { font: 700 1.05rem var(--display); color: var(--ink); margin: 0 0 12px; }
+.pe-list { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pe-list li { position: relative; padding: 10px 12px 10px 38px; background: color-mix(in srgb, var(--nivel) 9%, white); border-radius: 12px; font-weight: 600; font-size: .95rem; color: var(--ink); }
+.pe-list li::before { content: "✓"; position: absolute; left: 12px; top: 10px; color: var(--nivel); font-weight: 900; }
+.pe-panel__side { background: var(--cream); border: 2px solid var(--ink); border-radius: 22px; padding: 22px; box-shadow: 5px 5px 0 var(--nivel); }
+.pe-panel__side strong { display: block; font: 800 1.1rem var(--display); color: var(--ink); margin-bottom: 12px; }
+.pe-panel__side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.pe-panel__side li { display: flex; align-items: center; gap: 12px; font-weight: 600; color: var(--text); }
+.pe-panel__side li span { flex: none; display: grid; place-items: center; width: 42px; height: 42px; background: #fff; border: 2px solid var(--ink); border-radius: 12px; font-size: 1.2rem; }
+
+/* Tabla de áreas */
+.pe-table-wrap { position: relative; overflow-x: auto; background: #fff; border: 2px solid var(--ink); border-radius: 24px; box-shadow: var(--shadow); }
+.pe-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: .98rem; }
+.pe-table th, .pe-table td { padding: 13px 18px; border-bottom: 1px solid var(--line); }
+.pe-table thead th { background: var(--ink); color: #fff; font: 700 .95rem var(--display); text-align: center; border-bottom: 0; }
+.pe-table thead th:first-child { text-align: left; }
+.pe-table thead th[style] { box-shadow: inset 0 -6px 0 var(--nivel); }
+.pe-table tbody th { text-align: left; font-weight: 700; color: var(--ink); }
+.pe-table td { text-align: center; width: 18%; font-weight: 900; font-size: 1.1rem; }
+.pe-table td:nth-child(2) { color: var(--inicial); }
+.pe-table td:nth-child(3) { color: var(--primaria); }
+.pe-table td:nth-child(4) { color: var(--secundaria); }
+.pe-table tbody tr:nth-child(even) { background: #fbfaf6; }
+.pe-table tbody tr:hover { background: #fff4d6; }
+.pe-table tbody tr:last-child > * { border-bottom: 0; }
+
+/* Ciclo del bimestre */
+.pe-cycle { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; position: relative; }
+.pe-cycle::before { content: ""; position: absolute; left: 6%; right: 6%; top: 32px; border-top: 3px dashed var(--ink); opacity: .35; }
+.pe-cycle li { position: relative; background: #fff; border: 2px solid var(--ink); border-radius: 24px; padding: 22px; box-shadow: var(--shadow); }
+.pe-cycle__n { position: absolute; top: -16px; right: 18px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--gold); border: 2px solid var(--ink); font: 800 .95rem var(--display); color: var(--ink); }
+.pe-cycle__ico { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 16px; background: #e8eef7; border: 2px solid var(--ink); font-size: 1.5rem; }
+.pe-cycle h3 { font-size: 1.15rem; margin: 14px 0 6px; }
+.pe-cycle p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+@media (max-width: 960px) {
+  .pe-track { grid-template-columns: 1fr; }
+  .pe-panel { grid-template-columns: 1fr; gap: 24px; }
+  .pe-cycle { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 30px; }
+  .pe-cycle::before { display: none; }
+}
+@media (max-width: 600px) {
+  .pe-list, .pe-cycle { grid-template-columns: 1fr; }
+  .pe-track__steps li { min-height: 52px; font-size: .9rem; }
+  .pe-panel .btns .btn { width: 100%; }
+}

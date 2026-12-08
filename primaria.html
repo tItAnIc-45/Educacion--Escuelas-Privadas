@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Educación Primaria | IEP Isaac Newton School</title>
+  <meta name="description" content="Educación Primaria en el Colegio Isaac Newton de Barranca: inglés constante, matemática de nivel superior y valores, de 1.º a 6.º grado.">
+  <meta name="theme-color" content="#132b47">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="IEP Isaac Newton School">
+  <meta property="og:title" content="Educación Primaria | IEP Isaac Newton School">
+  <meta property="og:description" content="Educación Primaria en el Colegio Isaac Newton de Barranca: inglés constante, matemática de nivel superior y valores, de 1.º a 6.º grado.">
+  <link rel="icon" type="image/png" href="images/escudo-colegio.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contacto.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="level-page" style="--nivel:var(--primaria)">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA (igual en todas las páginas) ============ -->
+  <header class="hd">
+    <div class="hd__in">
+      <a href="index.html" class="hd-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+        <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+        <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+      </a>
+      <button class="hd-burger" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="hd-nav" aria-label="Navegación principal">
+        <a href="index.html#inicio">Inicio</a>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-nosotros">Nosotros <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-nosotros">
+            <a href="index.html#nosotros"><span aria-hidden="true">🏫</span>Quiénes somos</a>
+            <a href="index.html#vida-escolar"><span aria-hidden="true">📸</span>Vida escolar</a>
+          </div>
+        </div>
+        <div class="hd-dd">
+          <button type="button" class="hd-dd__btn" aria-expanded="false" aria-controls="dd-niveles">Niveles <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="hd-dd__menu" id="dd-niveles">
+            <a href="inicial.html"><span aria-hidden="true">🧸</span>Inicial</a>
+            <a href="primaria.html" aria-current="page"><span aria-hidden="true">📚</span>Primaria</a>
+            <a href="secundaria.html"><span aria-hidden="true">🎓</span>Secundaria</a>
+          </div>
+        </div>
+        <a href="index.html#deportes">Deportes</a>
+        <a href="index.html#matriculas">Admisión 2027</a>
+        <a href="#contacto">Contacto</a>
+        <a href="intranet-app/" class="hd-btn hd-btn--blue">Intranet</a>
+        <a href="matricula.html" class="hd-btn hd-btn--gold">Matrícula</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== PRESENTACIÓN DEL NIVEL ===== -->
+    <section class="phero" aria-labelledby="nivel-title">
+      <div class="wrap phero__in">
+        <div>
+          <nav aria-label="Ruta de navegación"><ol class="crumbs"><li><a href="index.html">Inicio</a></li><li><a href="index.html#nivel-educativo">Niveles</a></li><li aria-current="page">Primaria</li></ol></nav>
+          <span class="pill">Educación Primaria</span>
+          <h1 id="nivel-title">Educación Primaria</h1>
+          <!-- TEXTO EDITABLE: descripción del nivel -->
+          <p>Una primaria sólida, con inglés constante y matemática de nivel superior, donde cada estudiante aprende con seguridad y forma buenos hábitos de estudio.</p>
+          <ul class="phero__facts" aria-label="Datos del nivel"><li>1.º a 6.º grado</li><li>Inglés constante</li><li>Matemática de nivel superior</li></ul>
+          <div class="btns">
+            <a class="btn" href="matricula.html?nivel=Primaria#solicitud">Solicitar vacante <span aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="#distingue">Conoce más</a>
+          </div>
+        </div>
+        <figure class="media media--wide"><img src="images/nivel-2.jpg" alt="Ilustración de un laboratorio escolar de ciencias" width="800" height="600"></figure>
+      </div>
+    </section>
+
+    <!-- ===== PUNTOS FUERTES (EDITABLES) ===== -->
+    <section class="sec" id="distingue" aria-labelledby="distingue-title">
+      <div class="wrap">
+        <div class="heading reveal">
+          <span class="eyebrow">Educación Primaria</span>
+          <h2 id="distingue-title">Lo que nos <em>distingue</em></h2>
+        </div>
+        <ul class="pillars">
+          <li class="reveal"><span aria-hidden="true">🇬🇧</span><strong>Inglés constante</strong>Práctica continua del idioma durante toda la etapa.</li>
+          <li class="reveal"><span aria-hidden="true">➗</span><strong>Matemática de nivel superior</strong>Razonamiento lógico y resolución de problemas.</li>
+          <li class="reveal"><span aria-hidden="true">📖</span><strong>Comprensión lectora</strong>Lectura, escritura y expresión oral.</li>
+          <li class="reveal"><span aria-hidden="true">🤝</span><strong>Valores y convivencia</strong>Respeto, responsabilidad y trabajo en equipo.</li>
+        </ul>
+
+        <h3 class="sub">Grados que ofrecemos</h3>
+        <ul class="grades reveal"><li>1.º grado</li><li>2.º grado</li><li>3.º grado</li><li>4.º grado</li><li>5.º grado</li><li>6.º grado</li></ul>
+      </div>
+    </section>
+
+    <!-- ===== GALERÍA =====
+         Guarda las fotos en la carpeta images con los nombres primaria-1.jpg hasta primaria-6.jpg.
+         Mientras no existan, esta sección se oculta sola (ver script.js). -->
+    <section class="sec sec--alt gallery" id="galeria" data-hide-if-empty aria-labelledby="galeria-title">
+      <div class="wrap">
+        <div class="heading reveal">
+          <span class="eyebrow">Galería</span>
+          <h2 id="galeria-title">Así vivimos <em>Primaria</em></h2>
+        </div>
+        <div class="grid grid--3">
+          <figure class="media media--card reveal" data-label="Foto 1 de Primaria"><img src="images/primaria-1.jpg" alt="Actividades de Educación Primaria, foto 1" loading="lazy"></figure>
+          <figure class="media media--card reveal" data-label="Foto 2 de Primaria"><img src="images/primaria-2.jpg" alt="Actividades de Educación Primaria, foto 2" loading="lazy"></figure>
+          <figure class="media media--card reveal" data-label="Foto 3 de Primaria"><img src="images/primaria-3.jpg" alt="Actividades de Educación Primaria, foto 3" loading="lazy"></figure>
+          <figure class="media media--card reveal" data-label="Foto 4 de Primaria"><img src="images/primaria-4.jpg" alt="Actividades de Educación Primaria, foto 4" loading="lazy"></figure>
+          <figure class="media media--card reveal" data-label="Foto 5 de Primaria"><img src="images/primaria-5.jpg" alt="Actividades de Educación Primaria, foto 5" loading="lazy"></figure>
+          <figure class="media media--card reveal" data-label="Foto 6 de Primaria"><img src="images/primaria-6.jpg" alt="Actividades de Educación Primaria, foto 6" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LLAMADO A LA ACCIÓN Y OTROS NIVELES ===== -->
+    <section class="sec sec--tight" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-band reveal">
+          <div>
+            <h2 id="cta-title">¿Quieres una vacante en Primaria para 2027?</h2>
+            <p>Completa la solicitud en línea y el colegio te confirmará requisitos y fechas.</p>
+          </div>
+          <a class="btn btn--on-dark" href="matricula.html?nivel=Primaria#solicitud">Ir a la solicitud <span aria-hidden="true">→</span></a>
+        </div>
+
+        <h3 class="sub">Conoce los otros niveles</h3>
+        <div class="other-levels">
+          <a href="inicial.html" style="--nivel:var(--inicial)"><span aria-hidden="true">🧸</span><span><strong>Educación Inicial</strong><small>3 a 5 años</small></span><b aria-hidden="true">→</b></a>
+          <a href="secundaria.html" style="--nivel:var(--secundaria)"><span aria-hidden="true">🎓</span><span><strong>Educación Secundaria</strong><small>1.º a 5.º año</small></span><b aria-hidden="true">→</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIE DE PÁGINA (igual en todas las páginas) ============ -->
+  <footer class="ft" id="contacto">
+    <div class="wrap">
+      <div class="ft__main">
+        <div class="ft__about">
+          <a href="index.html" class="ft-brand" aria-label="IEP Isaac Newton School, ir a la página de inicio">
+            <img src="images/escudo-colegio.png" alt="Escudo IEP Isaac Newton School" class="hd-shield" style="width: auto; object-fit: contain;">
+            <span class="hd-name" aria-hidden="true"><small>IEP</small><strong>ISAAC NEWTON</strong><strong>SCHOOL</strong></span>
+          </a>
+          <p>Educación integral en Inicial, Primaria y Secundaria: excelencia académica, valores y deporte en Barranca.</p>
+        </div>
+        <nav class="ft__col" aria-label="Explora">
+          <strong>EXPLORA</strong>
+          <a href="index.html#nosotros">Nosotros</a>
+          <a href="index.html#nivel-educativo">Niveles educativos</a>
+          <a href="index.html#deportes">Deportes</a>
+          <a href="index.html#vida-escolar">Vida escolar</a>
+        </nav>
+        <nav class="ft__col" aria-label="Servicios">
+          <strong>SERVICIOS</strong>
+          <a href="matricula.html">Matrículas 2027</a>
+          <a href="matricula.html#pagos">Información de pagos</a>
+          <a href="intranet-app/">Intranet escolar</a>
+        </nav>
+        <div class="ft__col">
+          <strong>CONTACTO</strong>
+          <address>Barranca, Lima · Perú</address>
+          <span>Escríbenos con los botones de la esquina inferior derecha.</span>
+          <a class="ft__social" href="https://www.facebook.com/IsaacNewtonSchool/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2.2C16.7 2.1 15.7 2 14.6 2 12.1 2 10.5 3.5 10.5 6.2V8H8v3.4h2.5V22H14V11.4h2.7L17 8z"/></svg> Facebook oficial <span class="sr-only">(se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+      <div class="ft__bottom">
+        <span>© 2026 IEP Isaac Newton School · Barranca</span>
+        <span>Prototipo académico · No es el sitio web oficial del colegio</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+  <script src="contacto.js" defer></script>
+</body>
+</html>

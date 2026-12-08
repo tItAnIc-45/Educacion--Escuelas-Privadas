@@ -1,0 +1,82 @@
+/* ============================================================
+   PESTAÑA COMUNIDAD (comunidad.html)
+   Prefijo .cm- · usa variables, .card, .benefits e .iband de styles.css.
+   ============================================================ */
+
+/* Filtros de momentos */
+.cm-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: -10px 0 34px; }
+.cm-filter { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 18px; background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 999px; font: 800 .92rem var(--sans); cursor: pointer; transition: background .2s, transform .2s, box-shadow .2s; }
+.cm-filter:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--ink); }
+.cm-filter[aria-pressed="true"] { background: var(--ink); color: #fff; box-shadow: 3px 3px 0 var(--gold-soft); }
+
+/* Momentos: fotos tipo instantánea, mismo estilo que la antigua «Vida escolar» */
+.cm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 34px; align-items: start; }
+.cm-moment { --giro: -1.6deg; position: relative; background: #fffdf8; border-radius: 3px; padding: 12px 12px 0; box-shadow: 0 1px 2px rgba(19,43,71,.14), 0 16px 26px -12px rgba(19,43,71,.38); transform: rotate(var(--giro)); transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s, opacity .3s; }
+.cm-moment:nth-child(3n+2) { --giro: 1.4deg; }
+.cm-moment:nth-child(3n) { --giro: -.8deg; }
+.cm-moment::before { content: ""; position: absolute; z-index: 2; top: -12px; left: 50%; width: 88px; height: 24px; transform: translateX(-50%) rotate(-3deg); background: rgba(229,182,109,.85); box-shadow: 0 1px 2px rgba(19,43,71,.18); }
+.cm-moment:hover { transform: rotate(0) translateY(-8px); box-shadow: 0 2px 3px rgba(19,43,71,.14), 0 26px 34px -14px rgba(19,43,71,.45); }
+.cm-moment[hidden] { display: none; }
+.cm-moment .media { aspect-ratio: 4 / 3; border-radius: 2px; }
+.cm-moment__txt { padding: 16px 6px 22px; }
+.cm-moment h3 { font-size: 1.15rem; line-height: 1.25; margin: 10px 0 6px; }
+.cm-moment p { margin: 0; font-size: .93rem; line-height: 1.55; color: var(--muted); }
+.cm-tag { display: inline-block; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); border-bottom: 3px solid var(--gold-soft); padding-bottom: 2px; }
+.cm-tag--deporte { color: var(--green); }
+.cm-tag--convivencia { color: var(--inicial); }
+
+/* Logros */
+.cm-trophies { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.cm-trophies li { display: flex; align-items: center; gap: 18px; padding: 20px 24px; background: var(--ink); color: #fff; border: 2px solid var(--ink); border-radius: 22px; box-shadow: 6px 6px 0 var(--gold); }
+.cm-trophies__ico { flex: none; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: #fff; border: 2px solid var(--gold); font-size: 2rem; }
+.cm-trophies strong { display: block; font: 800 1.25rem var(--display); }
+.cm-trophies span { color: #c9d4e0; font-size: .92rem; }
+
+/* Un año en el colegio */
+.cm-year { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; position: relative; }
+.cm-year::before { content: ""; position: absolute; left: 0; right: 0; top: 34px; height: 4px; background: repeating-linear-gradient(90deg, var(--gold) 0 14px, transparent 14px 22px); }
+.cm-year li { position: relative; display: flex; flex-direction: column; align-items: flex-start; }
+.cm-year__m { position: relative; display: grid; place-items: center; width: 70px; height: 70px; margin-bottom: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--gold-soft); font: 800 1rem var(--display); color: var(--ink); text-transform: uppercase; }
+.cm-year li:nth-child(odd) .cm-year__m { background: var(--ink); color: var(--gold-soft); }
+.cm-year strong { font: 700 1.02rem/1.3 var(--display); color: var(--ink); }
+.cm-year p { margin: 4px 0 0; font-size: .9rem; color: var(--muted); }
+
+/* Familias */
+.cm-family { display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 2px solid var(--ink); border-radius: 24px; padding: 26px; box-shadow: var(--shadow); }
+.cm-family > span { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: #e3f2ea; border: 2px solid var(--ink); font-size: 1.6rem; }
+.cm-family h3 { font-size: 1.25rem; margin: 16px 0 6px; }
+.cm-family p { margin: 0 0 18px; color: var(--muted); }
+.cm-family .link-arrow { margin-top: auto; }
+
+/* Collage en la banda de Facebook */
+.cm-stack { position: relative; min-height: 320px; }
+.cm-stack img { position: absolute; width: 62%; aspect-ratio: 4 / 3; object-fit: cover; border: 8px solid #fffdf8; border-radius: 4px; box-shadow: 0 18px 30px -12px rgba(0,0,0,.55); }
+.cm-stack img:nth-child(1) { left: 0; top: 10px; transform: rotate(-6deg); }
+.cm-stack img:nth-child(2) { right: 0; top: 0; width: 44%; aspect-ratio: 1; transform: rotate(5deg); }
+.cm-stack img:nth-child(3) { left: 22%; bottom: 0; transform: rotate(2deg); }
+
+@media (max-width: 960px) {
+  .cm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cm-year { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 30px; }
+  .cm-year::before { display: none; }
+  .cm-stack { min-height: 300px; max-width: 520px; width: 100%; }
+}
+@media (max-width: 600px) {
+  .cm-grid, .cm-trophies { grid-template-columns: 1fr; }
+  .cm-grid { max-width: 440px; margin-inline: auto; }
+  .cm-year { grid-template-columns: 1fr; gap: 0; }
+  .cm-year li { display: grid; grid-template-columns: 60px 1fr; column-gap: 16px; padding-bottom: 18px; }
+  .cm-year__m { grid-row: span 2; width: 56px; height: 56px; margin: 0; font-size: .85rem; }
+  .cm-stack { min-height: 240px; }
+}
+
+/* Canales de contacto (pestaña Familias) */
+.cm-channels { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.cm-channels li { display: flex; flex-direction: column; gap: 14px; background: var(--cream); border: 2px solid var(--ink); border-radius: 22px; padding: 22px; box-shadow: 4px 4px 0 var(--green); }
+.cm-channels li > span { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: #fff; border: 2px solid var(--ink); font-size: 1.5rem; }
+.cm-channels strong { display: block; font: 700 1.15rem var(--display); color: var(--ink); }
+.cm-channels p { margin: 4px 0 10px; color: var(--muted); font-size: .94rem; }
+.cm-channels a { font-weight: 800; color: var(--green); text-decoration: none; }
+.cm-channels a:hover { text-decoration: underline; }
+@media (max-width: 960px) { .cm-channels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .cm-channels { grid-template-columns: 1fr; } }
